@@ -1,0 +1,97 @@
+# We ❤️ Omarchy — eza theme (eza 0.20+).
+# Install: see the README ("Eza"). Without it, eza still follows the theme's
+# terminal palette (hot pink directories, red and blush accents).
+colourful: true
+
+filekinds:
+  normal: {foreground: "#ffffff"}
+  directory: {foreground: "#ff5fa2", is_bold: true}
+  symlink: {foreground: "#ff9ec7"}
+  pipe: {foreground: "#ffc2d6"}
+  block_device: {foreground: "#ff6a55", is_bold: true}
+  char_device: {foreground: "#ff6a55"}
+  socket: {foreground: "#ffc2d6", is_bold: true}
+  special: {foreground: "#ffbdb0"}
+  executable: {foreground: "#ff1f4b", is_bold: true}
+  mount_point: {foreground: "#ff8cc0", is_bold: true, is_underline: true}
+
+perms:
+  user_read: {foreground: "#ffd6e6"}
+  user_write: {foreground: "#ff1f4b"}
+  user_execute_file: {foreground: "#ff5fa2", is_bold: true}
+  user_execute_other: {foreground: "#ff5fa2"}
+  group_read: {foreground: "#ffc2d6"}
+  group_write: {foreground: "#dc143c"}
+  group_execute: {foreground: "#ff9ec7"}
+  other_read: {foreground: "#b39aa3"}
+  other_write: {foreground: "#b5294a"}
+  other_execute: {foreground: "#ff9ec7"}
+  special_user_file: {foreground: "#ff6a55"}
+  special_other: {foreground: "#ff6a55"}
+  attribute: {foreground: "#9a7a85"}
+
+size:
+  major: {foreground: "#ff1f4b"}
+  minor: {foreground: "#ffc2d6"}
+  number_byte: {foreground: "#ffd6e6"}
+  number_kilo: {foreground: "#ffc2d6"}
+  number_mega: {foreground: "#ff9ec7"}
+  number_giga: {foreground: "#ff5fa2", is_bold: true}
+  number_huge: {foreground: "#ff1f4b", is_bold: true}
+  unit_byte: {foreground: "#9a7a85"}
+  unit_kilo: {foreground: "#9a7a85"}
+  unit_mega: {foreground: "#b5294a"}
+  unit_giga: {foreground: "#b5294a"}
+  unit_huge: {foreground: "#dc143c"}
+
+users:
+  user_you: {foreground: "#ff1f4b", is_bold: true}
+  user_root: {foreground: "#ff6a55", is_bold: true}
+  user_other: {foreground: "#ffc2d6"}
+  group_yours: {foreground: "#ffc2d6"}
+  group_other: {foreground: "#b39aa3"}
+  group_root: {foreground: "#ff6a55"}
+
+links:
+  normal: {foreground: "#ff9ec7"}
+  multi_link_file: {foreground: "#ff8cc0", is_bold: true}
+
+git:
+  new: {foreground: "#ffc2d6"}
+  modified: {foreground: "#ff9a8a"}
+  deleted: {foreground: "#ff1f4b"}
+  renamed: {foreground: "#ff5fa2"}
+  typechange: {foreground: "#ff9ec7"}
+  ignored: {foreground: "#9a7a85", is_dimmed: true}
+  conflicted: {foreground: "#ff1f4b", is_bold: true}
+
+git_repo:
+  branch_main: {foreground: "#ff1f4b"}
+  branch_other: {foreground: "#ff5fa2"}
+  git_clean: {foreground: "#ffc2d6"}
+  git_dirty: {foreground: "#ff6a55"}
+
+file_type:
+  image: {foreground: "#ff9ec7"}
+  video: {foreground: "#ffc2dc"}
+  music: {foreground: "#ff8cc0"}
+  lossless: {foreground: "#ff5fa2"}
+  crypto: {foreground: "#ff667f"}
+  document: {foreground: "#ffd6e6"}
+  compressed: {foreground: "#ff6a55"}
+  temp: {foreground: "#9a7a85"}
+  compiled: {foreground: "#b5294a"}
+  build: {foreground: "#ffbdb0", is_underline: true}
+  source: {foreground: "#ffffff"}
+
+punctuation: {foreground: "#9a7a85"}
+date: {foreground: "#ff9ec7"}
+inode: {foreground: "#b39aa3"}
+blocks: {foreground: "#b39aa3"}
+header: {foreground: "#ffc2d6", is_underline: true}
+octal: {foreground: "#ff5fa2"}
+flags: {foreground: "#ffc2d6"}
+symlink_path: {foreground: "#ff8cc0"}
+control_char: {foreground: "#ff1f4b"}
+broken_symlink: {foreground: "#ff1f4b"}
+broken_path_overlay: {is_underline: true}

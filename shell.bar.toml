@@ -1,0 +1,10 @@
+# We ❤️ Omarchy: a see-through bar over the true-black wallpaper, white
+# text, and hot pink for modules calling attention to themselves.
+[bar]
+background = "#000000"
+background-alpha = 0.0
+text = "#ffffff"
+active = "#ff5fa2"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28

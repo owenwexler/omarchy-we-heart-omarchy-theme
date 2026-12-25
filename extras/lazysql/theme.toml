@@ -1,0 +1,43 @@
+# We ❤️ Omarchy — LazySQL colors, for LazySQL releases with a [theme]
+# section. Paste this into ~/.config/lazysql/config.toml (replacing any
+# existing [theme] tables). Older LazySQL releases have no theme settings and
+# follow the terminal's palette instead.
+[theme]
+Preset = "default"
+
+[theme.Colors]
+PrimitiveBackground = "default"
+ContrastBackground = "#1f0a12"
+MoreContrastBackground = "#4a0d1f"
+Border = "#9a7a85"
+Title = "#ff1f4b"
+Graphics = "#ff1f4b"
+PrimaryText = "#ffffff"
+SecondaryText = "#ffc2d6"
+TertiaryText = "#ff9ec7"
+InverseText = "#000000"
+ContrastSecondaryText = "#ff5fa2"
+SidebarTitleBorder = "#ff1f4b"
+Error = "#ff667f"
+ReadOnly = "#ff6a55"
+TableChange = "#ff9a8a"
+TableInsert = "#ffc2d6"
+TableDelete = "#ff1f4b"
+TableMarked = "#ff5fa2"
+EditorSelection = "#4a0d1f"
+EditorStatusBarBackground = "#1f0a12"
+EditorStatusBarText = "#ffd6e6"
+SQLKeyword = "#ff1f4b"
+SQLString = "#ffc2d6"
+SQLNumber = "#ff6a55"
+SQLComment = "#9a7a85"
+SQLFunction = "#ff5fa2"
+SQLOperator = "#ffffff"
+SQLType = "#dc143c"
+SQLBoolean = "#ff9ec7"
+SQLParameter = "#ff8cc0"
+JSONKey = "#ff1f4b"
+JSONString = "#ffc2d6"
+JSONBoolean = "#ff5fa2"
+JSONNull = "#9a7a85"
+JSONNumber = "#ff6a55"

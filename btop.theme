@@ -1,0 +1,96 @@
+# We ❤️ Omarchy — bright red and crimson meters, hot pink network,
+# true-black background.
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]="#000000"
+
+# Main text color
+theme[main_fg]="#ffffff"
+
+# Title color for boxes
+theme[title]="#ffc2d6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ff5fa2"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#4a0d1f"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffc2dc"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#9a7a85"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#ffc2d6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1f0a12"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#ff9ec7"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#ff1f4b"
+theme[mem_box]="#dc143c"
+theme[net_box]="#ff5fa2"
+theme[proc_box]="#ff9ec7"
+
+# Box divider line and small boxes line color
+theme[div_line]="#4a0d1f"
+
+# Temperature graph color (blush -> hot pink -> bright red)
+theme[temp_start]="#ffc2d6"
+theme[temp_mid]="#ff5fa2"
+theme[temp_end]="#ff1f4b"
+
+# CPU graph colors (bubblegum -> hot pink -> bright red)
+theme[cpu_start]="#ff9ec7"
+theme[cpu_mid]="#ff5fa2"
+theme[cpu_end]="#ff1f4b"
+
+# Mem/Disk free meter
+theme[free_start]="#4a0d1f"
+theme[free_mid]="#b5294a"
+theme[free_end]="#dc143c"
+
+# Mem/Disk cached meter
+theme[cached_start]="#5c1a3a"
+theme[cached_mid]="#ff5fa2"
+theme[cached_end]="#ff8cc0"
+
+# Mem/Disk available meter
+theme[available_start]="#4d2a36"
+theme[available_mid]="#ff9ec7"
+theme[available_end]="#ffc2d6"
+
+# Mem/Disk used meter (coral -> bright red -> crimson)
+theme[used_start]="#ff6a55"
+theme[used_mid]="#ff1f4b"
+theme[used_end]="#dc143c"
+
+# Download graph colors (deep pink -> hot pink -> light pink)
+theme[download_start]="#6b1a44"
+theme[download_mid]="#ff5fa2"
+theme[download_end]="#ffc2dc"
+
+# Upload graph colors (wine -> bright red -> rose)
+theme[upload_start]="#6b0a20"
+theme[upload_mid]="#ff1f4b"
+theme[upload_end]="#ff667f"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#ff9ec7"
+theme[process_mid]="#ff5fa2"
+theme[process_end]="#ff1f4b"
+
+# Graph gradient colors (spectrum shades from background to foreground)
+theme[gradient_color_0]="#000000"
+theme[gradient_color_1]="#1f0a12"
+theme[gradient_color_2]="#4a0d1f"
+theme[gradient_color_3]="#8a0a26"
+theme[gradient_color_4]="#dc143c"
+theme[gradient_color_5]="#ff1f4b"
+theme[gradient_color_6]="#ff5fa2"
+theme[gradient_color_7]="#ffc2d6"

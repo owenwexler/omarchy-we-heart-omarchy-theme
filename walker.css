@@ -1,0 +1,7 @@
+/* Legacy Walker launcher colors (Omarchy 3); current Omarchy's launcher uses colors.toml. */
+@define-color selected-text #ff1f4b;
+@define-color text #ffffff;
+@define-color base #000000;
+@define-color border #ff1f4b;
+@define-color foreground #ffffff;
+@define-color background #000000;

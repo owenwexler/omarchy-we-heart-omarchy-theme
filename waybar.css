@@ -1,0 +1,8 @@
+/* Legacy Waybar colors (Omarchy 3); current Omarchy's bar uses colors.toml and shell.bar.toml. */
+@define-color foreground #ffffff;
+@define-color background #000000;
+window#waybar { background: transparent; color: @foreground; }
+tooltip { background: #000000; color: @foreground; border: 1px solid #ff1f4b; }
+#workspaces button { color: @foreground; }
+#workspaces button.active { color: #ff1f4b; }
+#workspaces button.urgent { color: #ff5fa2; }

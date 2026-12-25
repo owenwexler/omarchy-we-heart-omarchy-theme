@@ -1,0 +1,49 @@
+# We ❤️ Omarchy. Current Omarchy regenerates this file from colors.toml
+# when the theme is installed from git; it is kept for hand-installed copies.
+[colors.primary]
+background = "#000000"
+foreground = "#ffffff"
+
+[colors.cursor]
+text = "#000000"
+cursor = "#ffffff"
+
+[colors.vi_mode_cursor]
+text = "#000000"
+cursor = "#ffffff"
+
+[colors.search.matches]
+foreground = "#000000"
+background = "#ff9ec7"
+
+[colors.search.focused_match]
+foreground = "#000000"
+background = "#ff1f4b"
+
+[colors.footer_bar]
+foreground = "#000000"
+background = "#ffffff"
+
+[colors.selection]
+text = "#ffffff"
+background = "#4a0d1f"
+
+[colors.normal]
+black = "#000000"
+red = "#ff1f4b"
+green = "#ffc2d6"
+yellow = "#ff9a8a"
+blue = "#ff5fa2"
+magenta = "#dc143c"
+cyan = "#ff9ec7"
+white = "#ffffff"
+
+[colors.bright]
+black = "#9a7a85"
+red = "#ff667f"
+green = "#ffe3ee"
+yellow = "#ffbdb0"
+blue = "#ff8cc0"
+magenta = "#f0446a"
+cyan = "#ffc2dc"
+white = "#ffffff"

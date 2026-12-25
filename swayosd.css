@@ -1,0 +1,8 @@
+/* Legacy SwayOSD colors (Omarchy 3); current Omarchy's OSD uses colors.toml. */
+@define-color foreground #ffffff;
+@define-color background #000000;
+@define-color background-color #000000;
+@define-color border-color #ff1f4b;
+@define-color label #ffc2d6;
+@define-color image #ffc2d6;
+@define-color progress #ff5fa2;

@@ -1,0 +1,49 @@
+# We ❤️ Omarchy — Posting theme.
+# Install: see the README ("Posting"). Select it with `theme: we-heart-omarchy`.
+name: we-heart-omarchy
+author: Owen Wexler
+description: Bright red, crimson and pink on OLED true black, with true-white text.
+dark: true
+
+primary: "#ff1f4b"     # bright red
+secondary: "#ff5fa2"   # hot pink
+accent: "#ff9ec7"      # bubblegum pink
+background: "#000000"
+surface: "#0a0507"
+panel: "#1f0a12"
+warning: "#ff6a55"
+error: "#ff667f"
+success: "#ffc2d6"
+
+text_area:
+  cursor: "reverse"
+  cursor_line: "on #0a0507"
+  cursor_line_gutter: "#ff1f4b on #0a0507"
+  matched_bracket: "bold #ff5fa2 on #4a0d1f"
+  selection: "on #4a0d1f"
+  gutter: "#9a7a85"
+
+syntax:
+  json_key: "bold #ff1f4b"
+  json_string: "#ffc2d6"
+  json_number: "#ff6a55"
+  json_boolean: "#ff5fa2"
+  json_null: "italic #9a7a85"
+
+url:
+  base: "#ffffff"
+  protocol: "#ff1f4b"
+  separator: "dim"
+
+variable:
+  resolved: "#ffc2d6"
+  unresolved: "#ff667f"
+
+method:
+  get: "#ff5fa2"
+  post: "#ff1f4b"
+  put: "#ff9ec7"
+  delete: "#dc143c"
+  patch: "#ff9a8a"
+  options: "#ffc2dc"
+  head: "#ffbdb0"

@@ -1,0 +1,55 @@
+# We ❤️ Omarchy — bright red, crimson and pink hearts on OLED true black,
+# with true-white text.
+mode = "dark"
+
+accent = "#ff1f4b"
+selection = "#4a0d1f"
+muted = "#9a7a85"
+
+background = "#000000"
+dark_background = "#0a0507"
+darker_background = "#050203"
+lighter_background = "#1f0a12"
+
+foreground = "#ffffff"
+dark_foreground = "#b39aa3"
+light_foreground = "#ffd6e6"
+bright_foreground = "#ffffff"
+
+# Window borders and shell surfaces: bright red fading into hot pink.
+hyprland_active_border = "rgba(ff1f4bff) rgba(ff5fa2ff) 45deg"
+hyprland_inactive_border = "rgba(1f0a12aa)"
+
+# ANSI slots stay in the Valentine's family: red is bright red, magenta is
+# crimson, blue is hot pink, cyan is bubblegum pink, green is blush, yellow is
+# salmon rose, orange is coral. Red stays the most saturated, so errors still
+# read as errors.
+red = "#ff1f4b"
+yellow = "#ff9a8a"
+orange = "#ff6a55"
+green = "#ffc2d6"
+cyan = "#ff9ec7"
+blue = "#ff5fa2"
+magenta = "#dc143c"
+brown = "#b5294a"
+
+bright_red = "#ff667f"
+bright_yellow = "#ffbdb0"
+bright_green = "#ffe3ee"
+bright_cyan = "#ffc2dc"
+bright_blue = "#ff8cc0"
+bright_magenta = "#f0446a"
+
+# Boot splash and login screen.
+splash_background = "#000000"
+splash_foreground = "#ffffff"
+splash_accent = "#ff1f4b"
+splash_error = "#ff667f"
+
+# Named theme colors, for reference by anything that reads colors.toml.
+bright_red_heart = "#ff1f4b"
+crimson = "#dc143c"
+hot_pink = "#ff5fa2"
+bubblegum = "#ff9ec7"
+blush = "#ffc2d6"
+raspberry = "#e0115f"
